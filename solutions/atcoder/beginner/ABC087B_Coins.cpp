@@ -1,5 +1,4 @@
 #include <iostream>
-#include <vector>
 
 int main() {
     int a, b, c, x;
